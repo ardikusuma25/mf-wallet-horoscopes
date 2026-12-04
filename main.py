@@ -6,7 +6,7 @@ import os
 LINE = "The stars say hold. You will sell Tuesday, buy back Thursday higher, and call the difference tuition."
 
 
-def main():
+def write_entry():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
@@ -16,4 +16,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()
