@@ -3,7 +3,7 @@
 
 import os
 
-LINE = "The stars say hold. You will sell Tuesday, buy back Thursday higher, and call the difference tuition."
+LINE = "Venus enters your wallet on Monday and leaves with it on Friday: one candle will undo a month of patience."
 
 
 def write_entry():

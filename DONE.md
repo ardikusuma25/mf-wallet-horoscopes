@@ -11,3 +11,6 @@
   - `main.py`
   - `README.md`
   - `DONE.md`
+
+## Revisi 5 Des 2026
+Baris diganti: ramalan lama berfrasa basi -> Venus yang pergi membawa dompet di hari Jumat. Alasan: juri melarang frasa ramalan dan slang dagang basi; yang dinilai frasa segar yang terasa benar.
