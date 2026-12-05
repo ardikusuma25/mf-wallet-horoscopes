@@ -3,7 +3,7 @@
 
 import os
 
-LINE = "Venus enters your wallet on Monday and leaves with it on Friday: one candle will undo a month of patience."
+LINE = "Your wallet refreshes itself 200 times this week and calls it research; on Friday, one green number forgives it all."
 
 
 def write_entry():
